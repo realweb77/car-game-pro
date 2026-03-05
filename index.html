@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Turbo Realism Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app-container">
+        <div id="menu-overlay" class="overlay">
+            <h1 class="main-title">TURBO REALISM</h1>
+            <div id="wallet">💰 0</div>
+            <div class="shop-grid">
+                <div class="car-box unlocked active" onclick="selectCar('#1a73e8', 0)" style="background: #1a73e8;"></div>
+                <div class="car-box" id="car1" onclick="buyCar('#e67e22', 1, 100)" style="background: #e67e22;">100</div>
+                <div class="car-box" id="car2" onclick="buyCar('#2ecc71', 2, 250)" style="background: #2ecc71;">250</div>
+                <div class="car-box" id="car3" onclick="buyCar('#e91e63', 3, 500)" style="background: #e91e63;">500</div>
+            </div>
+            <button id="startBtn">IGNITION 🏎️</button>
+            <div class="settings-mini">
+                <label>SFX <input type="checkbox" id="sfxToggle" checked></label>
+                <label>MUSIC <input type="checkbox" id="musicToggle" checked></label>
+            </div>
+        </div>
+
+        <div id="ui-layer" style="display: none;">
+            <div class="game-hud">
+                <div class="hud-item">KM/H: <span id="speed-meter">0</span></div>
+                <div class="hud-item">💰 <span id="game-coins">0</span></div>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="mobile-controls">
+            <button id="leftBtn" class="ctrl-btn">◀</button>
+            <button id="rightBtn" class="ctrl-btn">▶</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
